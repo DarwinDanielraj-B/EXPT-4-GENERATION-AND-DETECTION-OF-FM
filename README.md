@@ -50,9 +50,13 @@ analysis.
  If any Error, correct it in code and execute again 
 
 # TABULATION 
+<img width="1062" height="778" alt="image" src="https://github.com/user-attachments/assets/8f7b570d-4f0c-4a4f-8744-8dbd9ca451d1" />
 
 # CALCULATION 
+<img width="342" height="532" alt="image" src="https://github.com/user-attachments/assets/ab39f04f-24c4-400f-96ea-6c7bfac57344" />
 
 # MODEL GRAPH 
+<img width="1327" height="677" alt="image" src="https://github.com/user-attachments/assets/a5f6261a-fdb9-44a3-bf79-5a8a1a2f4b03" />
 
 # RESULT
+Thus, the FM signal is successfully generated.
